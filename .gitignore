@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
+.DS_Store
+data/raw/
+AGENTS.md
+SKILL.md
+antislop.md
